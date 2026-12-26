@@ -1,0 +1,103 @@
+/* 社区插件市场汉化 */
+
+/* 简介显示模式 */
+.cmz-desc-en .cmz-zh-desc {
+  display: none;
+}
+
+.cmz-desc-zh .community-item-desc,
+.cmz-desc-zh .community-modal-info-desc {
+  font-size: 0 !important;
+}
+
+.cmz-desc-zh .community-item-desc.cmz-no-zh,
+.cmz-desc-zh .community-modal-info-desc.cmz-no-zh {
+  font-size: var(--font-ui-small) !important;
+}
+
+.cmz-desc-zh .cmz-zh-desc {
+  font-size: var(--font-ui-small);
+}
+
+/* 名称显示模式 */
+.cmz-name-en .cmz-zh-name {
+  display: none;
+}
+
+.cmz-name-zh .community-item-name,
+.cmz-name-zh .community-modal-info-name {
+  font-size: 0 !important;
+}
+
+.cmz-name-zh .community-item-name > .cmz-zh-name {
+  font-size: var(--font-ui-medium);
+}
+
+.cmz-name-zh .community-modal-info-name > .cmz-zh-name {
+  font-size: var(--h2-size);
+}
+
+.cmz-name-zh .community-item-name > .flair,
+.cmz-name-zh .community-modal-info-name > .flair {
+  font-size: var(--font-ui-smaller);
+}
+
+/* 中文附加文本 */
+.cmz-zh-name {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.cmz-zh-desc {
+  color: var(--text-normal);
+  margin-top: 2px;
+}
+
+/* 中文搜索结果列表 */
+.cmz-results {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 0;
+}
+
+.cmz-results .community-item {
+  cursor: pointer;
+}
+
+.cmz-result-orig {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  font-weight: 400;
+  margin-left: 6px;
+}
+
+.cmz-results-empty {
+  padding: 12px 8px;
+  color: var(--text-muted);
+}
+
+/* 设置面板：已安装插件列表与侧栏导航 */
+.cmz-desc-zh .setting-item[data-plugin-id] .setting-item-description:not(.cmz-no-zh) {
+  font-size: 0 !important;
+}
+
+.cmz-desc-zh .setting-item[data-plugin-id] .setting-item-description .cmz-zh-desc {
+  font-size: var(--font-ui-small);
+}
+
+.cmz-name-zh .vertical-tab-nav-item-title {
+  font-size: 0 !important;
+}
+
+.cmz-name-zh .vertical-tab-nav-item-title > .cmz-zh-name {
+  font-size: var(--font-ui-small);
+}
+
+.cmz-name-zh .setting-item[data-plugin-id] .setting-item-name {
+  font-size: 0 !important;
+}
+
+.cmz-name-zh .setting-item[data-plugin-id] .setting-item-name > .cmz-zh-name {
+  font-size: var(--setting-group-heading-size, var(--font-ui-medium));
+}
