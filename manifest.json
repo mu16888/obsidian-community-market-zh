@@ -1,0 +1,10 @@
+{
+  "id": "community-market-zh",
+  "name": "插件市场汉化",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "把社区插件市场里的插件名称与简介显示为中文，并支持中文搜索（离线翻译库，覆盖 12166 个插件）。",
+  "author": "MF",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
